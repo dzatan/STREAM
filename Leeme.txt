@@ -1,0 +1,24 @@
+StreamLit
+crear carpeta o por powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+
+streamlit run App1.py
+
+**Remove-Item -Recurse -Force .venv
+
+entorno virtual:
+python -m venv .venv
+
+activar o por consola.
+.\.venv\Scripts\Activate.ps1
+
+
+instalar librerías y pandas
+pip install streamlit pandas matplotlib seaborn
+pip install plotly
+pip install folium streamlit-folium
+
+comprobar: 
+python --version
+where.exe python
