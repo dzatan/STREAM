@@ -1,11 +1,3 @@
-Country (or dependency),Continent,Population (2020),Med. Age,Urban Pop %,Density (P/Km²),Fert. Rate
-China,Asia,1439323776,38,61 %,153,1.7
-India,Asia,1380004385,28,35 %,464,2.2
-Japan,Asia,126476461,48,92 %,347,1.4
-Indonesia,Asia,273523615,30,56 %,151,2.3
-Pakistan,Asia,220892340,23,35 %,287,3.6
-United States,North America,331002651,38,83 %,36,1.8
-Mexico,North America,128932753,29,80 %,66,2.1
 Canada,North America,37742154,41,81 %,4,1.5
 Brazil,South America,212559417,33,87 %,25,1.7
 Colombia,South America,50882891,31,81 %,46,1.8
